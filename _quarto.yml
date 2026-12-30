@@ -7,8 +7,12 @@ website:
   navbar:
     left:
       - href: index.qmd
-        text: Home
-      - now.qmd
+        text: English
+      - href: now.qmd
+        text: Español
+      - href: research.qmd
+        text: Trayectoria
+
 
 format:
   html:
