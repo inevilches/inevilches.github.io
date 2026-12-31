@@ -20,6 +20,6 @@ format:
     css: styles.css
     toc: true
     fig-cap-location: bottom
-    emoji: true
+    from: markdown+emoji
 
 
