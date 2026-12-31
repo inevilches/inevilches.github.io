@@ -4,7 +4,7 @@ editor: visual
 ---
 We currently have two operational greenhouses in the Atacama Desert that use fog water.
 
-![Where our greenhouses are located](img/09-mapa-estudio.png)
+![Where our greenhouses are located](img/09-mapa-estudio.png){width=60% fig-align="center"}
 
 
 Discover the two locations in the Atacama Desert where we have been working with hydroponic crops and fog water.
