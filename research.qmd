@@ -4,7 +4,7 @@ editor: visual
 ---
 We currently have two operational greenhouses in the Atacama Desert that use fog water.
 
-![Where our greenhouses are located](img/09-mapa-estudio.JPEG)
+![Where our greenhouses are located](img/09-mapa-estudio.png)
 
 
 Discover the two locations in the Atacama Desert where we have been working with hydroponic crops and fog water.
@@ -14,7 +14,7 @@ Discover the two locations in the Atacama Desert where we have been working with
 Atacama UC Station, part of the UC Regional Centers.
 
 
-::: {#fig-patache layout-nrow="1" layout-valign="center"}
+::: {layout-nrow="1" layout-valign="center"}
 
 ![Atacama UC Station](img/01-estacion-atacama-patache.JPEG)
 
@@ -52,7 +52,7 @@ Have you ever seen this type of fog in nature? It has to be one of the most wond
 
 ## Falda Verde, Chañaral 
 
-## Published papers: 
+## Published papers
 
 If you'd like to take a deeper dive into our research on fog and agriculture, I recommend checking out some of our published papers:
 
