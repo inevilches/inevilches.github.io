@@ -13,6 +13,7 @@ website:
       - href: research.qmd
         text: Research
 
+from: markdown+emoji
 
 format:
   html:
@@ -20,6 +21,6 @@ format:
     css: styles.css
     toc: true
     fig-cap-location: bottom
-    from: markdown+emoji
+
 
 
