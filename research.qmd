@@ -2,3 +2,26 @@
 title: "Research"
 editor: visual
 ---
+
+Meet the locations in the Atacama Desert where we have been working with hydroponic crops and fog water:
+
+
+
+Atacama UC Station, part of UC Regional Centers 
+
+
+::: {#fig-patache layout-nrow="1" layout-valign="center"}
+
+![Atacama UC Station](img/01-estacion-atacama-patache.JPEG)
+
+![Greenhouse at Alto Patache](img/02-greenhouse-patache.JPEG)
+
+:::
+
+
+## Establishing hydroponic crops using fog water
+## Alto Patache, Iquique
+
+## Falda Verde, Chañaral 
+
+---
