@@ -11,7 +11,7 @@ website:
       - href: now.qmd
         text: English
       - href: research.qmd
-        text: Trayectoria
+        text: Research
 
 
 format:
