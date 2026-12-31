@@ -1,6 +1,6 @@
 ---
 title: "Ines Vilches"
-subtitle: "UC agronomist and PhD student"
+subtitle: "UC agronomist | UC PhD student | ibvilches@uc.cl"
 image:  img/me.JPEG
 toc: false
 about:

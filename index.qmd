@@ -1,7 +1,6 @@
 ---
 title: "Ines Vilches"
-subtitle: "Agrónoma UC y estudiante de Doctorado UC
-          ibvilches@uc.cl"
+subtitle: "Agrónoma UC | Estudiante de Doctorado UC | ibvilches@uc.cl"
 image:  img/me.JPEG
 toc: false
 about:
