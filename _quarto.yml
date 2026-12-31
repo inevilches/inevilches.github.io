@@ -7,9 +7,9 @@ website:
   navbar:
     left:
       - href: index.qmd
-        text: English
-      - href: now.qmd
         text: Español
+      - href: now.qmd
+        text: English
       - href: research.qmd
         text: Trayectoria
 
